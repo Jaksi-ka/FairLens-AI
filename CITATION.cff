@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it."
+title: "FairLens AI: Explainable and Fair Machine Learning for Credit Risk Assessment"
+authors:
+  - family-names: Sivakumar
+    given-names: Jaksika
+version: 1.0.0
+date-released: 2026-12-25
+repository-code: "https://github.com/Jaksi-ka/FairLens-AI"
+license: MIT
+type: software
+keywords:
+  - Artificial Intelligence
+  - Machine Learning
+  - Explainable AI
+  - Responsible AI
+  - Algorithmic Fairness
+  - Bias Mitigation
+  - Credit Risk Assessment
+  - SHAP
+  - XGBoost
+  - Fairlearn
